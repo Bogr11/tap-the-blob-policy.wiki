@@ -80,7 +80,6 @@
     privacy policies, or practices of any third-party sites or
     services.
 </p> <p><strong>Children’s Privacy</strong></p> <p>
-    These Services do not address anyone under the age of 13.
     I do not knowingly collect personally
     identifiable information from children under 13. In the case
     I discover that a child under 13 has provided
@@ -95,7 +94,7 @@
     periodically for any changes. I will
     notify you of any changes by posting the new Privacy Policy on
     this page.
-</p> <p>This policy is effective as of 2021-04-19</p> <p><strong>Contact Us</strong></p> <p>
+</p> <p>This policy is effective as of 2021-07-07</p> <p><strong>Contact Us</strong></p> <p>
     If you have any questions or suggestions about my
     Privacy Policy, do not hesitate to contact me at gercicontact@gmail.com.
 </p> <p>
